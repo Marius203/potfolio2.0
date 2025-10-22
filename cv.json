@@ -1,21 +1,21 @@
 {
   "analyticsCode": "",
   "basics": {
-    "name": "Anmol Singh",
+    "name": "Banu Marius-Valentin",
     "label": "Software Developer",
     "animated_main_label": "developer",
     "animated_secondary_initial_label": "software",
     "animated_secondary_final_label": "fullstack",
-    "image": "/pfp.jpeg",
+    "image": "/me.jpg",
     "email": "anmolsingh51200@gmail.com",
     "url": "https://anmol.pro",
     "summary": "Full Stack developer with experience building and deploying production-ready web apps in freelance teams. Delivered two client websites and worked closely with teams to create scalable, maintainable solutions.",
     "theme": "platinum",
     "location": {
-      "address": "Panipat",
-      "city": "Haryana",
-      "countryCode": "IN",
-      "region": "India"
+      "address": "Cluj-Napoca",
+      "city": "Cluj",
+      "countryCode": "RO",
+      "region": "Romania"
     },
     "profiles": [
       {
@@ -29,15 +29,15 @@
         "network": "GitHub",
         "icon": "mdi:github",
         "color": "#929AAB",
-        "username": "Anmol-TheDev",
-        "url": "https://github.com/Anmol-TheDev"
+        "username": "Marius203",
+        "url": "https://github.com/Marius203"
       },
       {
         "network": "Email",
         "icon": "ri:mail-fill",
         "color": "#D44638",
         "username": "anmolsingh",
-        "url": "mailto:anmolsingh51200@gmail.com"
+        "url": "banumarius203@icloud.com"
       },
       {
         "network": "GitHub Stars",
@@ -50,65 +50,59 @@
   },
   "work": [
     {
-      "name": "Advika Innovate",
+      "name": "D&A Education SRL",
       "position": "Frontend Developer",
       "location_type": "Remote",
-      "location": "IN",
-      "url": "https://advikainnovate.com/",
-      "startDate": "2025-07-01",
-      "endDate": null,
-      "summary": "Contributing to a centralized ecommerce platform to manage multiple ecommerce stores from a single interface, including order and inventory management.",
+      "location": "Bucharest, Romania",
+      "url": "https://www.daeducation.ro/",
+      "startDate": "2025-07-15",
+      "endDate": "2025-10-15",
+      "summary": "Developed and deployed a production-ready educational platform currently being used as a real-world application. Built entirely from scratch using React and Tailwind CSS, featuring a modern, responsive design. Implemented EmailJS API integration for seamless communication functionality, automated CI/CD deployment workflow on Vercel for continuous delivery, and comprehensive SEO optimization including sitemap.xml, meta tags, and robots.txt to maximize search engine visibility and user discoverability.",
       "responsibilities": [
-        "Developing and maintaining the frontend of a centralized ecommerce platform.",
-        "Implementing features for order management, inventory control, and other ecommerce functionalities.",
-        "Collaborating with the team to create a scalable and user-friendly platform."
+        "Built a production-ready educational platform from scratch using React and Tailwind CSS for a modern, responsive design.",
+        "Integrated EmailJS API to enable seamless communication functionality between users and the platform.",
+        "Implemented automated CI/CD deployment workflow on Vercel for continuous delivery and streamlined development process.",
+        "Conducted comprehensive SEO optimization including sitemap.xml, meta tags, and robots.txt to maximize search engine visibility.",
+        "Delivered a fully functional platform currently being used as a real-world application by end users."
       ],
       "skills": {
         "React": "simple-icons:react",
-        "MUI": "simple-icons:mui",
         "React Hook Form": "simple-icons:reacthookform",
         "React Query": "simple-icons:reactquery",
-        "Zod": "simple-icons:zod",
-        "TypeScript": "simple-icons:typescript",
+        "JavaScript": "simple-icons:javascript",
+        "Tailwind" : "simple-icons:tailwindcss",
         "CSS3": "ri:css3-fill",
         "Git": "mdi:git",
         "GitHub": "mdi:github"
       }
     },
     {
-      "name": "PixelSaffron",
-      "position": "Full-Stack Developer",
-      "location_type": "Remote",
-      "location": "IN",
-      "url": "https://pixelsaffron.in/",
-      "startDate": "2024-10-03",
+      "name": "Tvarita SRL",
+      "position": "Intern",
+      "location_type": "On-Site",
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "url": null,
+      "startDate": "2025-03-01",
       "endDate": "2025-06-30",
-      "summary": "Led front-end development for a full-stack eCommerce platform built for a Mumbai-based clothing brand. Implemented core features like order management, secure payment integration, and responsive UI for seamless user experience.",
+      "summary": "I designed, developed, and maintained a high-impact internal system using React, TypeScript, Tailwind CSS and PostgreSQL, delivering a seamless and responsive user experience. Additionally, I led the successful migration of a legacy PHP codebase to a modern React architecture, resulting in a noticeable improvement in performance",
 
       "responsibilities": [
-        "Built and maintained both front-end and back-end components of a production-ready eCommerce web app using modern web technologies.",
-        "Focused on building scalable, responsive, and maintainable front-end features, ensuring high performance and usability.",
-        "Integrated payment gateways and developed order management features to support real-time order processing.",
-        "Collaborated with clients and team members to align technical solutions with business needs.",
-        "Ensured clean, modular code and implemented best practices for performance optimization and maintainability.",
-        "Developed and connected RESTful APIs to handle key business logic and data flow between client and server."
+        "Designed and developed a high-impact internal system using React, TypeScript, Tailwind CSS, and PostgreSQL.",
+        "Led the migration of a legacy PHP codebase to a modern React architecture, improving performance and maintainability.",
+        "Built responsive and user-friendly interfaces ensuring seamless user experiences across devices.",
+        "Collaborated with cross-functional teams to gather requirements and deliver scalable solutions.",
+        "Optimized application performance through code refactoring and modern development practices."
       ],
 
       "skills": {
-        "Go": "simple-icons:go",
-        "Gin": "simple-icons:gin",
         "HTML5": "simple-icons:html5",
         "CSS3": "ri:css3-fill",
         "Tailwind": "mdi:tailwind",
-        "Bootstrap": "simple-icons:bootstrap",
-        "JavaScript ": "simple-icons:javascript",
         "TypeScript": "simple-icons:typescript",
         "Next-Js": "simple-icons:nextdotjs",
         "React": "simple-icons:react",
         "NodeJS": "ri:nodejs-line",
-
-        "Bruno": "simple-icons:bruno",
-        "Redux": "simple-icons:redux",
+        "PostgreSQL" : "simple-icons:postgresql",
         "Git": "mdi:git",
         "GitHub": "mdi:github"
       }
@@ -183,18 +177,6 @@
     {
       "name": "React",
       "icon": "simple-icons:react",
-      "level": "Advanced",
-      "keywords": ["Web Development", "Frontend", "Static Generation"]
-    },
-    {
-      "name": "Go-lang",
-      "icon": "simple-icons:go",
-      "level": "Advanced",
-      "keywords": ["Web Development", "Frontend", "Static Generation"]
-    },
-    {
-      "name": "Gin",
-      "icon": "simple-icons:gin",
       "level": "Advanced",
       "keywords": ["Web Development", "Frontend", "Static Generation"]
     },
@@ -341,7 +323,7 @@
       "stack": {
         "Next-Js": "simple-icons:nextdotjs",
         "Redux": "simple-icons:redux",
-        "PostGres": "simple-icons:postgresql",
+        "PostgreSQL": "simple-icons:postgresql",
         "Socket.io": "simple-icons:socketdotio",
         "Go-lang": "simple-icons:go",
         "Docker": "mdi:docker"
